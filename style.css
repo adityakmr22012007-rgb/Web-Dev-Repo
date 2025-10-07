@@ -1,0 +1,121 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: black;
+}
+.main{
+    height: 90vh;
+    background-image: url(Images/IN-en-20250929-TRIFECTA-perspective_4cf0c8a1-bd35-4d72-a49f-165021531dde_large.jpg);
+    background-size: max(1600px,100vw);
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+    
+}
+.box{
+        position: absolute;
+        top: 0;
+        height:90vh;
+        width: 100%;
+        opacity: 0.6;
+        background-color: black;
+}
+nav{
+    max-width: 80vw;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    padding: 10px 0px 70px;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+    height:25px ;
+}
+.ftext{
+    position: relative;
+    z-index:1 ;
+    gap: 23px;
+    max-width: 50vw;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-family: sans-serif;
+}
+.ftext :nth-child(1){
+    text-align: center;
+    font-weight: 800;
+    font-size: 53px;
+}
+.ftext :nth-child(2){
+    font-size: 17px;
+    font-weight:700;
+    text-align: center;
+}
+.ftext :nth-child(3){
+    text-align:center;
+}
+.sbutton{
+    max-width: 50vw;
+    margin: auto;
+    text-align: center;
+    padding-top: 30px;
+}
+.sbutton input{
+    position: relative;
+    z-index: 1;
+    font-family: sans-serif;
+    border: 1px solid rgba(237,230,230,0.55);
+height: 50px;
+width: 60%;
+border-radius: 5px;
+ background-color: rgba(23,23,23 ,0.2);
+ color: white;
+}
+.sbutton button{
+font-family: sans-serif;
+color: white;
+font-size: px;
+font-weight: 700;
+ height: 50px;
+ width: 30%;
+ background-color: red;
+ position: relative;
+ z-index: 1;
+ border-radius: 5px;
+ border: 2px solid red;
+}
+.fbuttons :nth-child(1){
+    background-color: rgba(23, 23, 23, 0.2);
+    color: white;
+    border: 1px solid rgba(237, 230, 230, 0.55);
+    border-radius: 5px;
+    font-family: sans-serif;
+    font-weight: 300;
+    height: 30px;
+    font-size: 18px;
+    width:  110px;
+}
+.fbuttons :nth-child(2){
+    height: 30px;
+    width: 75px;
+    background-color: red;
+    border: 2px solid red;
+    border-radius: 5px;
+    font-family: sans-serif;
+    font-weight: 300;
+    color: white;
+}
+@media screen and (max-width:500px){
+    .fbuttons :nth-child(1){
+                width: 60px;
+    }
+    .ftext :nth-child(1){
+    text-align: center;
+    font-weight: 800;
+    font-size: 33px;
+}
+}
